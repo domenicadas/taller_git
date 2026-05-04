@@ -5,7 +5,10 @@
 
 def main ():
     nombre= input("¿Cómo te llamas?")
+    
+    estado=input ("¿Cómo te sientes hoy?")
     print ("Hola", nombre, "Bienvenido a mi mundo")
+    print ("Hoy te sientes",estado)
 
 if __name__=="__main__":
     main()
